@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.deps/
+artifacts/
+/common
+/tools
+build/
+*.uf2
